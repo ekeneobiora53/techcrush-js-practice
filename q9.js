@@ -1,0 +1,12 @@
+/*
+
+ Write a program using a for loop that prints the multiplication table of 5, from 5×1 up to 5×10. Expected output format: 5 x 1 = 5 / 5 x 2 = 10 ... 5 x 10 = 50
+
+*/
+
+for (let i = 1; i <= 10; i++) { 
+  console.log(`5 * ${i} = ${5 * i}`);
+}
+
+// ${i} inserts the current number (1–10)
+// ${5 * i} calculates the result of 5 multiplied by i

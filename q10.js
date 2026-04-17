@@ -23,16 +23,16 @@ function gradeScore (score) {
 // Function to summarise student results
 function summarizeStudent(students) {
   return students.map(student => {
-    const grade = gradeScore(student.score); // get grade for each student
+    const grade = gradeScore(student.score); // Get grade for each student
     
-  return `${student.name} scored ${student.score} - Grade: ${grade}`; // return formatted string
+  return `${student.name} scored ${student.score} - Grade: ${grade}`; // Return formatted string
   });
 }
 //Array of student objects, each with name and score
 const students = [
-  { name: 'Amara', score: 88 },
-  { name: 'Ekene', score: 85 },
-  { name: 'Esther', score: 41 }
+  {name: 'Amara', score: 88},
+  {name: 'Ekene', score: 85},
+  {name: 'Esther', score: 41}
 ];
 
 console.log(summarizeStudent(students));
